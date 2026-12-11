@@ -1,0 +1,319 @@
+# TP08 Pierna tobillo pie
+
+Pierna, tobillo, pie e integración del miembro inferior
+
+Programa de TP: `LOCO/Anatomía2 Programa .pdf`. Rutas relativas a esta carpeta.
+Atlas UBA Módulo A: `limpia` = sin números (para tomarte); `num` = numerada, la leyenda va abajo.
+Las descripciones del campus son orientativas: abrir la imagen antes de afirmar un detalle.
+
+## Fotos reales (116)
+
+### Atlas UBA Módulo A
+- `1_fotos_reales/modA_L131_limpia_Pie_y_tobillo_derechos_Vista_superior.jpg` — Lám. 131 · Pie y tobillo derechos. Vista superior (pág. 155)
+- `1_fotos_reales/modA_L132_num_Pie_y_tobillo_derechos_Vista_superior_An.jpg` — Lám. 132 · Pie y tobillo derechos. Vista superior. Anatomía de superficie (pág. 156)
+  - Leyenda: 1. Maléolo medial 2. Maléolo lateral 3. Músculo extensor corto de los dedos 4. Tendón músculo extensor largo del dedo gordo 5. Tendón músculo extensor largo de los dedos 6. Red venosa superficial 2 4 5 1 3 5 5 5 6 Cátedra I LRA Dr Maffia S S I M L Lám. 132: Pie y tobillo derechos. Vista superior. Anatomía de superficie.
+- `1_fotos_reales/modA_L133_limpia_Pie_y_tobillo_derechos_Vista_medial.jpg` — Lám. 133 · Pie y tobillo derechos. Vista medial (pág. 157)
+- `1_fotos_reales/modA_L134_num_Pie_y_tobillo_derechos_Vista_medial_Anat.jpg` — Lám. 134 · Pie y tobillo derechos. Vista medial. Anatomía de superficie (pág. 158)
+  - Leyenda: 1. Cabeza del 1º metatarsiano 2. Tendón músculo extensor largo del dedo gordo 3. Red venosa superficial 4. Vena safena magna 5. Maléolo medial 6. Tendón conjunto 2 4 6 1 3 5 Cátedra I LRA Dr Maffia S P A S I Lám. 134: Pie y tobillo derechos. Vista medial. Anatomía de superficie.
+- `1_fotos_reales/modA_L153_limpia_Tibia_derecha_Vista_anterior.jpg` — Lám. 153 · Tibia derecha. Vista anterior (pág. 178)
+- `1_fotos_reales/modA_L154_num_Tibia_derecha_Vista_anterior_Accidentes.jpg` — Lám. 154 · Tibia derecha. Vista anterior. Accidentes óseos (pág. 179)
+  - Leyenda: 1. Epífisis proximal 2. Cara articular superior 3. Cóndilo medial 4. Cóndilo lateral 5. Cara articular peroneal 6. Tuberosidad tibial 7. Cuerpo de la tibia 8. Cara medial 9. Cara lateral 10. Borde anterior 11. Borde interóseo 12. Borde medial 13. Epífisis distal 14. Maléolo medial 15. Cara articular del maléolo medial 16. Cara articular inferior 3 6 4 14 16 15 2 5 7 9 8 10 1 13 11 12 Cátedra IIMuseo de AnatomíaDr. Giacomotti JD S I M L
+- `1_fotos_reales/modA_L155_limpia_Tibia_derecha_Vista_posterior.jpg` — Lám. 155 · Tibia derecha. Vista posterior (pág. 180)
+- `1_fotos_reales/modA_L156_num_Tibia_derecha_Vista_posterior_Accidentes.jpg` — Lám. 156 · Tibia derecha. Vista posterior. Accidentes óseos (pág. 181)
+  - Leyenda: 1. Epífisis proximal 2. Cara articular superior 3. Cóndilo medial 4. Cóndilo lateral 5. Eminencia intercondíleo 6. Tubérculo intercondíleo medial 7. Tubérculo intercondíleo lateral 8. Cara articular peroneal 9. Cuerpo de la tibia 10. Cara posterior 11. Línea del músculo sóleo 12. Borde medial 13. Borde interóseo 14. Epífisis distal 15. Maléolo medial 16. Cara articular del maléolo medial 17. Cara articular inferior 18. Escotadura peroneal Cátedra IIMuseo de AnatomíaDr. Giacomotti JD S I M L 9 1 14 4 3 2 8 10 12 13 18 15 7 6 5 11 16 17
+- `1_fotos_reales/modA_L157_limpia_Epifisis_proximal_de_la_tibia_izquierda.jpg` — Lám. 157 · Epífisis proximal de la tibia izquierda. Vista anterior (pág. 182)
+- `1_fotos_reales/modA_L158_num_Epifisis_proximal_de_la_tibia_izquierda.jpg` — Lám. 158 · Epífisis proximal de la tibia izquierda. Vista anterior. Accidentes óseos (pág. 183)
+  - Leyenda: 1. Epífisis proximal 2. Cara articular superior 3. Eminencia intercondílea 4. Tubérculo intercondíleo medial 5. Área intercondílea anterior 6. Tubérculo intercondíleo lateral 7. Cóndilo medial 8. Cóndilo lateral 9. Cara articular peronea 10. Tuberosidad de la tibia 11. Borde medial 12. Cara medial 13. Borde interóseo 14. Cara lateral 15. Borde anterior 5 10 13 8 15 11 1 2 6 4 3 7 12 14 9 Cátedra IDr. Prado PA S I M L
+- `1_fotos_reales/modA_L159_limpia_Epifisis_proximal_de_la_tibia_izquierda.jpg` — Lám. 159 · Epífisis proximal de la tibia izquierda. Vista posterior (pág. 184)
+- `1_fotos_reales/modA_L160_num_Epifisis_proximal_de_la_tibia_izquierda.jpg` — Lám. 160 · Epífisis proximal de la tibia izquierda. Vista posterior. Accidentes óseos (pág. 185)
+  - Leyenda: 1. Epífisis proximal 2. Cara articular superior 3. Eminencia intercondílea 4. Tubérculo intercondíleo medial 5. Área intercondílea posterior 6. Tubérculo intercondíleo lateral 7. Cóndilo medial 8. Cóndilo lateral 9. Cara articular peronea 10. Línea del músculo sóleo 11. Borde medial 12. Cara posterior 13. Borde interóseo 5 12 11 8 10 13 1 2 6 4 3 7 9 Cátedra IDr. Prado PA S I M L
+- `1_fotos_reales/modA_L161_limpia_Tibia_izquierda_cara_articular_superior.jpg` — Lám. 161 · Tibia izquierda: cara articular superior. Vista superior (pág. 186)
+- `1_fotos_reales/modA_L162_num_Tibia_izquierda_cara_articular_superior.jpg` — Lám. 162 · Tibia izquierda: cara articular superior. Vista superior. Accidentes óseos (pág. 187)
+  - Leyenda: 1. Cara articular superior 2. Cóndilo lateral 3. Cara articular del cóndilo lateral 4. Cóndilo medial 5. Cara articular del cóndilo medial 6. Eminencia intercondílea 7. Tubérculo intercondíleo lateral 8. Tubérculo incercondíleo medial 9. Área intercondílea anterior 10. Área intercondílea posterior Cátedra IDr. Prado PA P A M L
+- `1_fotos_reales/modA_L163_limpia_Epifisis_distal_de_la_tibia_izquierda_Vi.jpg` — Lám. 163 · Epífisis distal de la tibia izquierda. Vista anterior (pág. 188)
+- `1_fotos_reales/modA_L164_num_Epifisis_distal_de_la_tibia_izquierda_Vi.jpg` — Lám. 164 · Epífisis distal de la tibia izquierda. Vista anterior. Accidentes óseos (pág. 189)
+  - Leyenda: 1. Epífisis distal 2. Maléolo medial 3. Cara articular del maléolo medial 4. Cara articular inferior 5. Escotadura perónea 6. Borde medial 7. Borde interóseo 8. Borde anterior 9. Cara medial 10. Cara lateral 1 5 3 4 7 6 2 8 9 10 Cátedra IDr. Prado PA S I M L
+- `1_fotos_reales/modA_L165_limpia_Epifisis_distal_de_la_tibia_izquierda_Vi.jpg` — Lám. 165 · Epífisis distal de la tibia izquierda. Vista posterior (pág. 190)
+- `1_fotos_reales/modA_L166_num_Epifisis_distal_de_la_tibia_izquierda_Vi.jpg` — Lám. 166 · Epífisis distal de la tibia izquierda. Vista posterior. Accidentes óseos (pág. 191)
+  - Leyenda: 1. Epífisis distal 2. Maléolo medial 3. Cara articular del maléolo medial 4. Cara articular Inferior 5. Escotadura perónea 6. Surco maleolar 7. Borde medial 8. Borde interóseo 9. Cara posterior 1 5 3 4 7 8 2 6 9 Cátedra IDr. Prado PA S I M L
+- `1_fotos_reales/modA_L167_limpia_Perone_derecho_Vista_anterior.jpg` — Lám. 167 · Peroné derecho. Vista anterior (pág. 192)
+- `1_fotos_reales/modA_L168_num_Perone_derecho_Vista_anterior_Accidentes.jpg` — Lám. 168 · Peroné derecho. Vista anterior. Accidentes óseos (pág. 193)
+  - Leyenda: 1. Cabeza del peroné 2. Vértice de la cabeza del peroné 3. Cara articular de la cabeza del peroné 4. Cuello del peroné 5. Cuerpo del peroné 6. Borde interóseo 7. Cara medial 8. Borde anterior 9. Cara lateral 10. Maléolo lateral 1. Cara articular del maléolo lateral Cátedra IIMuseo de AnatomíaDr. Giacomotti JD S I M L
+- `1_fotos_reales/modA_L169_limpia_Perone_derecho_Vista_posterior.jpg` — Lám. 169 · Peroné derecho. Vista posterior (pág. 194)
+- `1_fotos_reales/modA_L170_num_Perone_derecho_Vista_posterior_Accidente.jpg` — Lám. 170 · Peroné derecho. Vista posterior. Accidentes óseos (pág. 195)
+  - Leyenda: 1. Cabeza del peroné 2. Vértice de la cabeza del peroné 3. Cara articular de la cabeza del peroné 4. Cuello del peroné 5. Cuerpo del peroné 6. Cresta medial 7. Borde interóseo 8. Cara posterior 9. Borde lateral 10. Borde posterior 11. Maléolo lateral 12. Cara articular del maléolo lateral 2 1 3 4 7 6 10 9 11 12 5 8 Cátedra IIMuseo de AnatomíaDr. Giacomotti JD S I M L
+- `1_fotos_reales/modA_L171_limpia_Pie_derecho_Modelo_anatomico_Vista_super.jpg` — Lám. 171 · Pie derecho. Modelo anatómico. Vista superior (pág. 196)
+- `1_fotos_reales/modA_L172_num_Pie_derecho_Modelo_anatomico_Vista_super.jpg` — Lám. 172 · Pie derecho. Modelo anatómico. Vista superior. Elementos óseos (pág. 197)
+  - Leyenda: 1. Falange distal 2. Falange intermedia 3. Falange proximal 4. 1º metatarsiano 5. 2º metatarsiano 6. 3º metatarsiano 7. 4º metatarsiano 8. 5º metatarsiano 9. Hueso cuneiforme medial 10. Hueso cuneiforme intermedio 11. Hueso cuneiforme lateral 12. Hueso navicular 13. Hueso cuboides 14. Hueso astrágalo 15. Hueso calcáneo 1 10 2 7 4 6 8 9 11 5 12 13 14 3 1 1 1 1 2 2 2 3 3 3 3 15 Cátedra I LRA Dr Maffia S Lám. 172: Pie derecho. Modelo anatómico. Vista superior. Elementos óseos.
+- `1_fotos_reales/modA_L173_limpia_Pie_derecho_Modelo_anatomico_Vista_oblic.jpg` — Lám. 173 · Pie derecho. Modelo anatómico. Vista oblicua (posterior-lateral- superior) (pág. 198)
+- `1_fotos_reales/modA_L174_num_Pie_derecho_Modelo_anatomico_Vista_oblic.jpg` — Lám. 174 · Pie derecho. Modelo anatómico. Vista oblicua (posterior-lateral- superior). Huesos (pág. 199)
+  - Leyenda: 1. Falange distal 2. Falange intermedia 3. Falange proximal 4. 1º Metatarsiano 5. 2º Metatarsiano 6. 3º Metatarsiano 7. 4º Metatarsiano 8. 5º Metatarsiano 9. Hueso cuneiforme medial 10. Hueso cuneiforme intermedio 11. Hueso cuneiforme lateral 12. Hueso navicular 13. Hueso cuboides 14. Hueso astrágalo 15. Hueso calcáneo Cátedra I LRA Dr Maffia S
+- `1_fotos_reales/modA_L213_limpia_Miembro_inferior_derecho_Vista_posterior.jpg` — Lám. 213 · Miembro inferior derecho. Vista posterior (pág. 240)
+- `1_fotos_reales/modA_L214_num_Miembro_inferior_derecho_Vista_posterior.jpg` — Lám. 214 · Miembro inferior derecho. Vista posterior. Huesos, músculos y elementos vasculonerviosos (pág. 241)
+  - Leyenda: -Elementos musculares: 1. Músculo semimembranoso 2. Tendón músculo semitendinoso 3. Músculo grácil 4. Músculo sartorio 5. Músculo bíceps femoral 6. Músculo gastrocnemio (cabeza medial) 7. Músculo gastrocnemio (cabeza lateral) 8. Músculo sóleo 9. Tendón calcáneo -Elementos vasculares: 10. Arteria poplítea 11. Vena poplítea 12. Vena safena menor 13. Vena safena magna 14. Arteria tibial posterior 15. Venas tibiales posteriores -Nervios: 16. Nervio tibial 17. Nervio peroneo común 18. Nervio cutáneo sural lateral 19. Nervio cutáneo sural medial -Elementos óseos: 20. Fémur (cara poplítea) Cátedra IIMuseo de Anatomía Gennari O S I
+- `1_fotos_reales/modA_L215_limpia_Pie_izquierdo_Region_dorsal_Vista_superi.jpg` — Lám. 215 · Pie izquierdo. Región dorsal. Vista superior. Plano superficial (pág. 242)
+- `1_fotos_reales/modA_L216_num_Pie_izquierdo_Region_dorsal_Vista_superi.jpg` — Lám. 216 · Pie izquierdo. Región dorsal. Vista superior. Plano superficial. Músculos y elementos vasculonerviosos (pág. 243)
+  - Leyenda: -Músculos: 1. Tendón músculo tibial anterior 2. Tendón músculo extensor largo del dedo gordo 3. Tendón músculo extensor largo de los dedos 4. Músculo extensor corto del dedo gordo -Vasos: 5. Arteria tibial anterior 6. Arteria dorsal del pie 7. Arteria metatarsiana dorsal 8. Vena safena magna - Nervios: 9. Nervio peroneo profundo 10. Nervio cutáneo dorsal medial 11. Nervio cutáneo dorsal intermedio -Otros: 12. Retináculo superior de los músculos extensores 13. Retináculo inferior de los músculos extensores Cátedra IIMuseo de AnatomíaDr. Giacomotti JD S I M L
+- `1_fotos_reales/modA_L217_limpia_Pie_derecho_Vista_medial.jpg` — Lám. 217 · Pie derecho. Vista medial (pág. 244)
+- `1_fotos_reales/modA_L218_num_Pie_derecho_Vista_medial_Huesos_musculos.jpg` — Lám. 218 · Pie derecho. Vista medial. Huesos, músculos y elementos vasculonerviosos (pág. 245)
+  - Leyenda: -Elementos nerviosos: 1. Nervio tibial 2. Nervio plantar medial 3. Nervio plantar lateral 4. Ramo calcáneo medial (nervio tibial) 5. Nervio digital plantar común 6. Nervio digital plantar propio 7. Nervio cutáneo dorsal medial -Elementos musculares: 8. Músculo flexor corto de los dedos 9. Músculo abductor del dedo gordo 10. Tendón del músculo tibial anterior 11. Tendón del músculo extensor largo del dedo gordo 12. Tendón del músculo tibial posterior 13. Tendón del músculo flexor largo de los dedos 14. Tendón calcáneo -Elementos vasculares: 15. Arteria tibial posterior 16. Arteria plantar medial 17. Arteria plantar lateral 18. Vena safena magna 19. V.enas tibiales posteriores -Huesos: 20. Tibia S I P A
+- `1_fotos_reales/modA_L219_limpia_Pie_y_tobillo_izquierdo_Vista_medial.jpg` — Lám. 219 · Pie y tobillo izquierdo. Vista medial (pág. 246)
+- `1_fotos_reales/modA_L220_num_Pie_y_tobillo_izquierdo_Vista_medial_Mus.jpg` — Lám. 220 · Pie y tobillo izquierdo. Vista medial. Músculos y drenaje venoso superficial (pág. 247)
+  - Leyenda: -Sistema venoso: 1. Vena safena magna -Músculos: 2. Tendón calcáneo 3. Tendón músculo tibial anterior 4. Músculo tibial posterior -Accidentes óseos: 5. Maléolo medial Catedra I UAQ A P S I
+- `1_fotos_reales/modA_L221_limpia_Pie_y_tobillo_derecho_Vista_anterior.jpg` — Lám. 221 · Pie y tobillo derecho. Vista anterior (pág. 248)
+- `1_fotos_reales/modA_L222_num_Pie_y_tobillo_derecho_Vista_anterior_Hue.jpg` — Lám. 222 · Pie y tobillo derecho. Vista anterior. Huesos, músculos, elementos articulares y nerviosos (pág. 249)
+  - Leyenda: -Huesos: 1. Cuerpo del peroné 2. Cuerpo de la tibia -Elementos articulares: 3. Membrana interósea 4. Retináculo extensor -Inserciones musculares: 5. Tendón músculo extensor largo del dedo gordo 6. Tendón músculo tibial anterior 7. Tendón del músculo extensor largo de los dedos -Nervios: 8. Nervio peroneo profundo 2 1 7 5 6 8 4 3 Catedra I UAQ S I M L Lám. 222: Pie y tobillo derecho. Vista anterior. Huesos, músculos, elementos articulares y nerviosos.
+- `1_fotos_reales/modA_L223_limpia_Pie_y_tobillo_derecho_Vista_lateral.jpg` — Lám. 223 · Pie y tobillo derecho. Vista lateral (pág. 250)
+- `1_fotos_reales/modA_L224_num_Pie_y_tobillo_derecho_Vista_lateral_Hues.jpg` — Lám. 224 · Pie y tobillo derecho. Vista lateral. Huesos, elementos articulares y músculos (pág. 251)
+  - Leyenda: -Accidentes óseos: 1. Cuerpo de la tibia 2. Cuerpo del peroné 3. Tuberosidad del calcáneo -Elementos articulares: 4. Membrana inteósea 5. Retináculo extensor 6. Aponeurosis plantar -Inserciones musculares: 7. Tendón del músculo extensor largo de los dedos 8. Tendón del músculo tercer peroneo 9. Tendón del músculo peroneo corto 10. Tendón del músculo peroneo largo 11. Tendón calcáneo Catedra I UAQ A P S I
+- `1_fotos_reales/modA_L225_limpia_Pie_izquierdo_Corte_parasagital_a_nivel.jpg` — Lám. 225 · Pie izquierdo. Corte parasagital a nivel del 2º metatarsiano (pág. 252)
+- `1_fotos_reales/modA_L226_num_Pie_izquierdo_Corte_parasagital_a_nivel.jpg` — Lám. 226 · Pie izquierdo. Corte parasagital a nivel del 2º metatarsiano. Estructuras osteoarticulares y elementos vasculares (pág. 253)
+  - Leyenda: -Huesos: 1. Hueso peroné 2. Hueso tibia 3. Hueso astrágalo 4. Hueso navicular 5. Hueso cuneiforme di 6. Hueso 2º metatarsiano 7. Hueso calcáneo -Elementos articulares: 8. Cápsula articular -Músculos: 9 1º dó ú l flexor largo de los dedos 10. Tendón calcáneo 11. Tendón músculo externo largo de los dedos -Arterias: 12 A i ibi l anterior 13. Arteria tarsiana medial 14. Arteria digital plantar propia Catedra I UAQ A P S I
+- `1_fotos_reales/modA_L227_limpia_Pie_y_tobillo_izquierdo_Modelo_anatomico.jpg` — Lám. 227 · Pie y tobillo izquierdo. Modelo anatómico. Vista superior (pág. 254)
+- `1_fotos_reales/modA_L228_num_Pie_y_tobillo_izquierdo_Modelo_anatomico.jpg` — Lám. 228 · Pie y tobillo izquierdo. Modelo anatómico. Vista superior. Huesos, músculos y elementos vasculonerviosos (pág. 255)
+  - Leyenda: -Huesos: 1. Hueso tibia -Músculos: 2. Músculo peroneo corto 3. Músculo extensor l d l d d anterior 5. Músculo abductor del dedo gordo 6. Tendón músculo extensor largo del dedo gordo dó ú l dedos -Elementos vasculonerviosos: 8. Arteria tibial anterior 9. Nervio peroneo profundo 0 á 11. Ramo cutáneo dorsal lateral 12. Arteria tarsiana lateral -Otros: 13. Retináculo extensor Cátedra I LRA Dr Maffia S S I M L
+- `1_fotos_reales/modA_L229_limpia_Pie_derecho_Vista_oblicua_medial_plantar.jpg` — Lám. 229 · Pie derecho. Vista oblicua (medial-plantar) (pág. 256)
+- `1_fotos_reales/modA_L230_num_Pie_derecho_Vista_oblicua_medial_plantar.jpg` — Lám. 230 · Pie derecho. Vista oblicua (medial-plantar). Huesos, músculos y elementos vasculonerviosos (pág. 257)
+  - Leyenda: -Huesos: 1. Maléolo medial –Músculos: 2. Músculo cuadrado plantar 3. Músculo flexor corto de los dedos 4. Tendón músculo tibial posterior 5. Tendón músculo flexor largo del dedo gordo 6. Músculo abductor del dedo gordo 7. Tendón calcáneo –Arterias: 8. Arteria tibial posterior 9. Arteria plantar medial 10. Arteria plantar lateral –Venas: 11. Vena tibial posterior 12. Vena safena magna -Nervios: 13. Nervio tibial posterior 14. Nervio plantar medial 15. Nervio plantar lateral 16. Nervios digitales plantares propios Lám. 230: Pie derecho. Vista oblicua (medial-plantar). Huesos, músculos y elementos vasculonerviosos. Cátedra I UAQ 11
+- `1_fotos_reales/modA_L231_limpia_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 231 · Pie derecho. Región plantar. Vista inferior. Plano superficial (pág. 258)
+- `1_fotos_reales/modA_L232_num_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 232 · Pie derecho. Región plantar. Vista inferior. Plano superficial. Aponeurosis y elementos vasculonerviosos (pág. 259)
+  - Leyenda: -Aponeurosis: 1. Aponeurosis plantar medial 2. Fascículos digitales de la aponeurosis plantar medial 3. Fascia plantar lateral - Arterias: 4. Arteria plantar medial 5. Arteria plantar lateral 6. Arterias metatarsianas plantares -Nervios: 7. Nervios digitales plantares comunes 8. Nervio cutáneo dorsal lateral - Venas 9. Vena safena menor Cátedra IIMuseo de Anatomía Negrete ME P A M L
+- `1_fotos_reales/modA_L233_limpia_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 233 · Pie derecho. Región plantar. Vista inferior (pág. 260)
+- `1_fotos_reales/modA_L234_num_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 234 · Pie derecho. Región plantar. Vista inferior. Plano muscular superficial y elementos vasculonerviosos (pág. 261)
+  - Leyenda: -Músculos: 1. Músculo flexor corto de los dedos 2. Músculo abductor del dedo gordo 3. Músculo abductor del dedo pequeño 4. Músculo flexor corto del 5º dedo 5. Músculo flexor largo del dedo gordo -Arterias: 6. Arteria plantar medial 7. Arteria plantar lateral 8. Arteria metatarsianas plantares 9. Arterias digitales propias del dedo gordo -Nervios: 10. Nervio plantar medial 11. Nervio plantar lateral 12. Nervio digital plantar común 13. Nervios digitales plantares propios del dedo gordo 14. Nervio cutáneo dorsal lateral 15. Ramos calcáneos del nervio tibial -Venas: 16. Vena safena menor 17. Venas tibiales posteriores Cátedra IIMuseo de Anatomía Negrete ME P A M L
+- `1_fotos_reales/modA_L235_limpia_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 235 · Pie derecho. Región plantar. Vista inferior (pág. 262)
+- `1_fotos_reales/modA_L236_num_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 236 · Pie derecho. Región plantar. Vista inferior. Plano muscular medio y superficial (pág. 263)
+  - Leyenda: 1. Músculo cuadrado plantar (seccionado) 2. Músculo flexor largo de los dedos 3. Músculo lumbricales 4. Tendón del músculo flexor largo del dedo gordo 5. Cabeza medial del músculo flexor corto del dedo gordo 6. Músculo abductor del dedo gordo 7. Músculo abductor del dedo pequeño 8. Músculo flexor corto del dedo pequeño 9. Músculo interóseo plantar 10. Músculo flexor corto de los dedos Cátedra IIMuseo de AnatomíaFernández Falcón C P A M L
+- `1_fotos_reales/modA_L237_limpia_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 237 · Pie derecho. Región plantar. Vista inferior. Se ha empleado una sonda acanalada para separar los tendones del músculo flexor largo de los de (pág. 264)
+- `1_fotos_reales/modA_L238_num_Pie_derecho_Region_plantar_Vista_inferio.jpg` — Lám. 238 · Pie derecho. Región plantar. Vista inferior. Accidentes óseos y músculos (pág. 265)
+  - Leyenda: -Accidentes óseos: 1. Tuberosidad del calcáneo -Elementos articulares: 2. Ligamento plantar -Músculos e inserciones: 3. Inserción del músculo flexor corto de los dedos y aponeurosis plantar 4. Tendón del músculo flexor largo de los dedos 5. Tendón del músculo peroneo largo 6. Músculo interóseos plantares 7. Tendón del músculo flexor corto de los dedos 2 1 5 4 7 7 7 6 6 6 3 * Cátedra I UAQ P A M L
+
+### Atlas Fotográfico Cát. 1
+- `1_fotos_reales/cat1_L091_Pie_y_tobillo_vista_superior.jpg` — Lám. 91 · Pie y tobillo, vista superior (pág. 132)
+- `1_fotos_reales/cat1_L092_Pie_y_tobillo_vista_medial.jpg` — Lám. 92 · Pie y tobillo, vista medial (pág. 133)
+- `1_fotos_reales/cat1_L093_Planta_del_pie.jpg` — Lám. 93 · Planta del pie (pág. 134)
+- `1_fotos_reales/cat1_L109_Epifisis_proximal_de_la_tibia_vista_superior.jpg` — Lám. 109 · Epífisis proximal de la tibia, vista superior (pág. 151)
+- `1_fotos_reales/cat1_L110_Epifisis_distal_de_la_tibia_vista_anterior.jpg` — Lám. 110 · Epífisis distal de la tibia, vista anterior (pág. 152)
+- `1_fotos_reales/cat1_L111_Epifisis_distal_de_la_tibia_vista_posterior.jpg` — Lám. 111 · Epífisis distal de la tibia, vista posterior (pág. 153)
+- `1_fotos_reales/cat1_L112_Perone_vista_anterior.jpg` — Lám. 112 · Peroné, vista anterior (pág. 154)
+- `1_fotos_reales/cat1_L113_Perone_vista_posterior.jpg` — Lám. 113 · Peroné, vista posterior (pág. 155)
+- `1_fotos_reales/cat1_L114_Epifisis_proximal_del_perone_vista_anterior.jpg` — Lám. 114 · Epífisis proximal del peroné, vista anterior (pág. 156)
+- `1_fotos_reales/cat1_L115_Epifisis_proximal_del_perone.jpg` — Lám. 115 · Epífisis proximal del peroné (pág. 157)
+- `1_fotos_reales/cat1_L116_Epifisis_distal_del_perone_vista_anterior.jpg` — Lám. 116 · Epífisis distal del peroné, vista anterior (pág. 158)
+- `1_fotos_reales/cat1_L117_Epifisis_distal_del_perone.jpg` — Lám. 117 · Epífisis distal del peroné (pág. 159)
+- `1_fotos_reales/cat1_L132_Pie_y_tobillo_vista_medial.jpg` — Lám. 132 · Pie y tobillo, vista medial (pág. 176)
+- `1_fotos_reales/cat1_L133_Pie_y_tobillo_anterior_huesos_musculos_nervi.jpg` — Lám. 133 · Pie y tobillo anterior, huesos músculos nervios (pág. 177)
+- `1_fotos_reales/cat1_L134_Pie_y_tobillo_vista_lateral.jpg` — Lám. 134 · Pie y tobillo, vista lateral (pág. 178)
+- `1_fotos_reales/cat1_L135_Pie_corte_parasagital_2do_metatarsiano.jpg` — Lám. 135 · Pie, corte parasagital 2do metatarsiano (pág. 179)
+- `1_fotos_reales/cat1_L136_Pie_oblicua_medial_plantar.jpg` — Lám. 136 · Pie oblicua medial plantar (pág. 180)
+- `1_fotos_reales/cat1_L137_Pie_region_plantar_accidentes_oseos_y_muscul.jpg` — Lám. 137 · Pie, región plantar, accidentes óseos y músculos (pág. 181)
+- `1_fotos_reales/cat1_L138_Dorso_del_pie_musculos_y_vasculonervioso.jpg` — Lám. 138 · Dorso del pie, músculos y vasculonervioso (pág. 182)
+- `1_fotos_reales/cat1_L139_Pie_oblicua_medial_plantar_musculos_y_vascul.jpg` — Lám. 139 · Pie oblicua medial plantar, músculos y vasculonervioso (pág. 183)
+- `1_fotos_reales/cat1_L140_Pie_modelo_vista_superior_huesos.jpg` — Lám. 140 · Pie modelo, vista superior, huesos (pág. 185)
+- `1_fotos_reales/cat1_L141_Pie_modelo_oblicua_posterolateral_huesos.jpg` — Lám. 141 · Pie modelo, oblicua posterolateral, huesos (pág. 186)
+- `1_fotos_reales/cat1_L147_Pie_y_tobillo_modelo_vista_superior.jpg` — Lám. 147 · Pie y tobillo modelo, vista superior (pág. 192)
+
+### Campus 2026 · material fotográfico
+- `1_fotos_reales/campus_p02.jpg` — Tibia y peroné proximales (pág. 2)
+- `1_fotos_reales/campus_p03.jpg` — Tibia proximal y platillo tibial (pág. 3)
+- `1_fotos_reales/campus_p04.jpg` — Epífisis distal de la tibia (pág. 4)
+- `1_fotos_reales/campus_p05.jpg` — Epífisis distal del peroné y la tibia (pág. 5)
+- `1_fotos_reales/campus_p06.jpg` — Superficies del tobillo: astrágalo y pinza tibioperonea (pág. 6)
+- `1_fotos_reales/campus_p07.jpg` — Peroné, extremo proximal (pág. 7)
+- `1_fotos_reales/campus_p08.jpg` — Peroné, extremo distal (pág. 8)
+- `1_fotos_reales/campus_p09.jpg` — Esqueleto del pie: vistas superior, inferior, medial y lateral (pág. 9)
+- `1_fotos_reales/campus_p10.jpg` — Calcáneo y astrágalo (pág. 10)
+- `1_fotos_reales/campus_p11.jpg` — Pierna: fascia y venas (pág. 11)
+- `1_fotos_reales/campus_p12.jpg` — Pierna: venas superficiales y nervios (pág. 12)
+- `1_fotos_reales/campus_p13.jpg` — Venas safenas de la pierna (pág. 13)
+- `1_fotos_reales/campus_p14.jpg` — Pierna, compartimentos en preparados (pág. 14)
+- `1_fotos_reales/campus_p15.jpg` — Pie, vista lateral: tendones (pág. 15)
+- `1_fotos_reales/campus_p16.jpg` — Pie, vista medial: tendones (pág. 16)
+- `1_fotos_reales/campus_p17.jpg` — Tobillo: venas y túnel del tarso (pág. 17)
+- `1_fotos_reales/campus_p18.jpg` — Retináculos del tobillo; corte transversal (pág. 18)
+- `1_fotos_reales/campus_p19.jpg` — Dorso del pie; corte de articulación (pág. 19)
+- `1_fotos_reales/campus_p20.jpg` — Ligamentos del tobillo (pág. 20)
+- `1_fotos_reales/campus_p21.jpg` — Corte sagital del pie con partes blandas (pág. 21)
+- `1_fotos_reales/campus_p22.jpg` — Planta del pie, cuatro capas (pág. 22)
+- `1_fotos_reales/campus_p23.jpg` — Planta, vasos y nervios plantares (pág. 23)
+- `1_fotos_reales/campus_p24.jpg` — Planta, ligamentos (pág. 24)
+- `1_fotos_reales/campus_p25.jpg` — Pierna: huesos y músculos (pág. 25)
+- `1_fotos_reales/campus_p26.jpg` — Planta superficial y aponeurosis; talón (pág. 26)
+- `1_fotos_reales/campus_p27.jpg` — Planta: músculos y esqueleto (pág. 27)
+- `1_fotos_reales/campus_p28.jpg` — Planta, planos musculares (pág. 28)
+- `1_fotos_reales/campus_p29.jpg` — Antepié y articulaciones de los dedos (pág. 29)
+- `1_fotos_reales/campus_p30.jpg` — Talón; corte transversal (pág. 30)
+- `1_fotos_reales/campus_p31.jpg` — Pierna y dorso del pie, vistas anterior y lateral (pág. 31)
+- `1_fotos_reales/campus_p32.jpg` — Pierna y pie: músculos peroneos y extensores (pág. 32)
+- `1_fotos_reales/campus_p33.jpg` — Tibia y peroné; superficie del tobillo abierta (pág. 33)
+- `1_fotos_reales/campus_p34.jpg` — Articulación del tobillo abierta (pág. 34)
+- `1_fotos_reales/campus_p35.jpg` — Pie medial: ligamentos (pág. 35)
+- `1_fotos_reales/campus_p36.jpg` — Ligamentos del tarso (pág. 36)
+- `1_fotos_reales/campus_p37.jpg` — Cortes del tobillo (pág. 37)
+- `1_fotos_reales/campus_p38.jpg` — Cortes del pie (pág. 38)
+- `1_fotos_reales/campus_p39.jpg` — Corte sagital del dedo gordo (pág. 39)
+- `1_fotos_reales/campus_p40.jpg` — Cortes de los dedos y retropié (pág. 40)
+- `1_fotos_reales/campus_p41.jpg` — Esqueleto del pie, vistas (pág. 41)
+- `1_fotos_reales/campus_p42.jpg` — Corte sagital del pie (pág. 42)
+
+## Diagramas (74)
+
+### Pró 2ª ed.
+- `2_diagramas/pro_p0938_fig9-13_9-14.jpg` — Fig. 9-13 Huesos de la pierna derecha, vista posterior. Tibia. Peroné (fíbula). A. B. | Fig. 9-14 Tibia y peroné (fíbula) derechos, epífisis proxima- les. Vista superior. (pág. 938)
+- `2_diagramas/pro_p0939_fig9-15.jpg` — Fig. 9-15 Tibia y peroné (fíbula) derechos, epífisis distales. Vista inferior. (pág. 939)
+- `2_diagramas/pro_p0940_fig9-16.jpg` — Fig. 9-16 Huesos del pie derecho. Vista superior. Vista plantar. A. B. (pág. 940)
+- `2_diagramas/pro_p0941_fig9-17_9-18.jpg` — Fig. 9-17 Huesos del pie derecho. Vista medial. | Fig. 9-18 Huesos del pie derecho. Vista lateral. (pág. 941)
+- `2_diagramas/pro_p0942_fig9-19.jpg` — Fig. 9-19 Astrágalo derecho. Vista inferior. Vista medial. A. B. (pág. 942)
+- `2_diagramas/pro_p0943_fig9-20_9-21.jpg` — Fig. 9-20 Calcáneo derecho. Vista superior. Vista medial. A. B. | Fig. 9-21 Huesos del pie derecho. Corte coronal que pasa por los huesos metatarsianos. Vista anterior. (pág. 943)
+- `2_diagramas/pro_p0996_fig9-91.jpg` — Fig. 9-91 Articulación tibioperonea, vista lateral de la rodilla derecha. (pág. 996)
+- `2_diagramas/pro_p0997_fig9-92.jpg` — Fig. 9-92 Articulaciones tibioperoneas derechas. Membrana interósea de la pierna. Vista anterior. Detalle de la sindesmo- A. B. sis tibioperonea. Vista posterior. (pág. 997)
+- `2_diagramas/pro_p0998_fig9-93_9-94.jpg` — Fig. 9-93 Corte transversal de la pierna derecha a nivel de su tercio medio, vista inferior. | Fig. 9-94 Músculos superficiales del compartimento ante- (pág. 998)
+- `2_diagramas/pro_p1001_fig9-95.jpg` — Fig. 9-95 Músculos profundos del compartimento anterior de la pierna derecha. Vista anterior. (pág. 1001)
+- `2_diagramas/pro_p1002_fig9-96.jpg` — Fig. 9-96 Músculos de la pierna derecha, vista lateral. (pág. 1002)
+- `2_diagramas/pro_p1003_fig9-97_9-98.jpg` — Fig. 9-97 Músculos del compartimento posterior de la pier- na derecha, plano superficial. Vista posterior. | Fig. 9-98 Músculos del compartimento posterior de la pier- na derecha, segundo plano. Vista posterior. (pág. 1003)
+- `2_diagramas/pro_p1004_fig9-99.jpg` — Fig. 9-99 Músculos del compartimento posterior de la pier- na derecha, plano profundo. Vista posterior. (pág. 1004)
+- `2_diagramas/pro_p1005_fig9-100_9-101.jpg` — Fig. 9-100 Arterias de la pierna derecha. Vista anterior. | Fig. 9-101 Arterias de la pierna derecha. Vista posterior. (pág. 1005)
+- `2_diagramas/pro_p1006_fig9-102.jpg` — Fig. 9-102 Nervio tibial. Vista posterior de la pierna dere- cha. (pág. 1006)
+- `2_diagramas/pro_p1007_fig9-103.jpg` — Fig. 9-103 Nervios peroneos. Vista lateral de la pierna derecha. (pág. 1007)
+- `2_diagramas/pro_p1008_fig9-104.jpg` — Fig. 9-104 Nervios peroneos (fibulares). Vista anterior de la pierna derecha. (pág. 1008)
+- `2_diagramas/pro_p1009_fig9-106_9-105.jpg` — Fig. 9-106 Articulación del tobillo. Vista anterior del pie derecho, con flexión plantar. | Fig. 9-105 Nervios y venas superficiales de la pierna derecha. Vista anterior. Vista posterior. A. B. (pág. 1009)
+- `2_diagramas/pro_p1010_fig9-107_9-108.jpg` — Fig. 9-107 Articulaciones del tobillo y del pie. Vista anterior del pie derecho. | Fig. 9-108 Articulaciones del tobillo y del pie. Vista medial del pie derecho. (pág. 1010)
+- `2_diagramas/pro_p1011_fig9-109_9-110.jpg` — Fig. 9-109 Articulaciones del tobillo y del pie. Vista lateral del pie derecho. | Fig. 9-110 Articulaciones del tobillo y del pie. Vista posterior del pie derecho. (pág. 1011)
+- `2_diagramas/pro_p1012_fig9-111.jpg` — Fig. 9-111 Articulación talocrural derecha. Corte coronal que pasa por el cuerpo del astrágalo, vista anterior. (pág. 1012)
+- `2_diagramas/pro_p1013_fig9-112.jpg` — Fig. 9-112 Corte transverso y oblicuo del pie derecho, que pasa por la articulación talocrural. (pág. 1013)
+- `2_diagramas/pro_p1014_fig9-113_9-114.jpg` — Fig. 9-113 Pie derecho, vista medial del arco longitudinal, porción medial. | Fig. 9-114 Huesos del pie derecho, vista superior. El astrágalo está desplazado hacia medial y rotado 180° sobre su eje longi- (pág. 1014)
+- `2_diagramas/pro_p1015_fig9-115.jpg` — Fig. 9-115 Vista inferior de la región posterior del pie derecho. Ligamentos plantares. Se ve el recorrido del tendón del múscu- lo peroneo largo. (pág. 1015)
+- `2_diagramas/pro_p1016_fig9-116.jpg` — Fig. 9-116 Pie derecho, vista anterior. Corte coronal a nivel del arco transverso distal. (pág. 1016)
+- `2_diagramas/pro_p1017_fig9-117.jpg` — Fig. 9-117 Músculos extensor corto de los dedos y extensor corto del dedo gordo. Tendones de los músculos extensores lar- (pág. 1017)
+- `2_diagramas/pro_p1020_fig9-118.jpg` — Fig. 9-118 Inserciones musculares del pie. Vista plantar. En rojo las inserciones proximales (orígenes), en azul las inserciones dis- tales (inserciones). (pág. 1020)
+- `2_diagramas/pro_p1021_fig9-119.jpg` — Fig. 9-119 Aponeurosis plantar del pie derecho. Vista plantar. (pág. 1021)
+- `2_diagramas/pro_p1022_fig9-120.jpg` — Fig. 9-120 Tercera capa de músculos de la planta del pie derecho. Vista plantar. (pág. 1022)
+- `2_diagramas/pro_p1023_fig9-121.jpg` — Fig. 9-121 Primera capa de músculos de la planta del pie derecho. Vista plantar. (pág. 1023)
+- `2_diagramas/pro_p1024_fig9-122.jpg` — Fig. 9-122 Segunda capa de músculos de la planta del pie derecho. Vista plantar. (pág. 1024)
+- `2_diagramas/pro_p1025_fig9-123.jpg` — Fig. 9-123 Cuarta capa de músculos de la planta del pie derecho. Vista plantar. (pág. 1025)
+- `2_diagramas/pro_p1026_fig9-124.jpg` — Fig. 9-124 Arteria dorsal del pie. Dorso del pie derecho. Se retiraron los tendones del músculo extensor largo de los dedos y (pág. 1026)
+- `2_diagramas/pro_p1027_fig9-125_9-126.jpg` — Fig. 9-125 Arterias de la planta del pie derecho. Se retiraron: la aponeurosis plantar, los músculos flexor corto de los dedos, fle- | Fig. 9-126 Arterias del tercer dedo del pie derecho. Vista medial. (pág. 1027)
+- `2_diagramas/pro_p1028_fig9-127.jpg` — Fig. 9-127 Proyección de las venas superficiales del dorso del pie derecho. (pág. 1028)
+- `2_diagramas/pro_p1029_fig9-128.jpg` — Fig. 9-128 Nervios plantares lateral y medial. Vista plantar del pie derecho. Se retiraron la aponeurosis plantar y el músculo fle- xor corto de los dedos. (pág. 1029)
+- `2_diagramas/pro_p1030_fig9-129.jpg` — Fig. 9-129 Nervios peroneos (fibulares), ramos terminales. Vista dorsal del pie derecho. (pág. 1030)
+- `2_diagramas/pro_p1031_fig9-130_9-131.jpg` — Fig. 9-130 Proyección de las estructuras que se encuentran en el surco retromaleolar medial. Vista medial y posterior del pie derecho. | Fig. 9-131 Proyección de las estructuras que se encuentran en el túnel del tarso. Vista medial del pie derecho. (pág. 1031)
+- `2_diagramas/pro_p1032_fig9-132_9-133.jpg` — Fig. 9-132 Corte sagital del pie derecho. Vista medial. | Fig. 9-133 Impresión plantar normal, podograma. Los puntos de apoyo del pie están marcados en un color más oscuro. (pág. 1032)
+- `2_diagramas/pro_p1033_fig9-134_9-135.jpg` — Fig. 9-134 Curvaturas del pie derecho apoyado, vista | Fig. 9-135 Pie derecho, vista lateral del arco longitudinal, porción lateral. (pág. 1033)
+- `2_diagramas/pro_p1034_fig9-137_9-136.jpg` — Fig. 9-137 Ubicación de la línea del centro de gravedad del | Fig. 9-136 Compartimentos del pie derecho. Corte transversal a nivel del hueso cuneiforme medial, vista anterior. (pág. 1034)
+- `2_diagramas/pro_p1035_fig9-138.jpg` — Fig. 9-138 Ciclo de la marcha del miembro inferior derecho. Un ciclo completo es el tiempo que transcurre entre dos contac- (pág. 1035)
+
+### Netter 7ª ed.
+- `2_diagramas/netter_p0821_Pierna_Tibia_y_perone.jpg` — Pierna Tibia y peroné (pág. 821)
+- `2_diagramas/netter_p0822_Pierna_Tibia_y_perone.jpg` — Pierna Tibia y peroné (pág. 822)
+- `2_diagramas/netter_p0823_Inserciones_de_los_musculos_de_la_pierna.jpg` — Inserciones de los músculos de la pierna (pág. 823)
+- `2_diagramas/netter_p0824_Musculos_de_la_pierna_diseccion_superficial.jpg` — Músculos de la pierna (disección superficial): visión posterior (pág. 824)
+- `2_diagramas/netter_p0826_Musculos_de_la_pierna_diseccion_intermedia_v.jpg` — Músculos de la pierna (disección intermedia): visión posterior (pág. 826)
+- `2_diagramas/netter_p0827_Musculos_de_la_pierna_diseccion_profunda_vis.jpg` — Músculos de la pierna (disección profunda): visión posterior (pág. 827)
+- `2_diagramas/netter_p0828_Musculos_de_la_pierna_vision_lateral.jpg` — Músculos de la pierna: visión lateral (pág. 828)
+- `2_diagramas/netter_p0830_Musculos_de_la_pierna_diseccion_superficial.jpg` — Músculos de la pierna (disección superficial): visión anterior (pág. 830)
+- `2_diagramas/netter_p0832_Musculos_de_la_pierna_diseccion_profunda_vis.jpg` — Músculos de la pierna (disección profunda): visión anterior (pág. 832)
+- `2_diagramas/netter_p0833_Drenaje_venoso_de_la_pierna.jpg` — Drenaje venoso de la pierna (pág. 833)
+- `2_diagramas/netter_p0834_Pierna_secciones_transversales_y_compartimie.jpg` — Pierna: secciones transversales y compartimientos fasciales (pág. 834)
+- `2_diagramas/netter_p0836_Tarso_y_pie_Huesos_del_pie.jpg` — Tarso y pie Huesos del pie (pág. 836)
+- `2_diagramas/netter_p0837_Tarso_y_pie_Huesos_del_pie.jpg` — Tarso y pie Huesos del pie (pág. 837)
+- `2_diagramas/netter_p0838_Calcaneo.jpg` — Calcáneo (pág. 838)
+- `2_diagramas/netter_p0839_Ligamentos_y_tendones_del_tobillo_y_tarso.jpg` — Ligamentos y tendones del tobillo y tarso (pág. 839)
+- `2_diagramas/netter_p0840_Ligamentos_y_tendones_del_pie_vision_plantar.jpg` — Ligamentos y tendones del pie: visión plantar (pág. 840)
+- `2_diagramas/netter_p0841_Vainas_tendinosas_del_tobillo.jpg` — Vainas tendinosas del tobillo (pág. 841)
+- `2_diagramas/netter_p0842_Musculos_del_dorso_del_pie_diseccion_superfi.jpg` — Músculos del dorso del pie: disección superficial (pág. 842)
+- `2_diagramas/netter_p0843_Dorso_del_pie_diseccion_profunda.jpg` — Dorso del pie: disección profunda (pág. 843)
+- `2_diagramas/netter_p0844_Region_plantar_del_pie_diseccion_superficial.jpg` — Región plantar del pie: disección superficial (pág. 844)
+- `2_diagramas/netter_p0845_Musculos_de_la_region_plantar_del_pie_primer.jpg` — Músculos de la región plantar del pie: primer plano (pág. 845)
+- `2_diagramas/netter_p0846_Musculos_de_la_region_plantar_del_pie_segund.jpg` — Músculos de la región plantar del pie: segundo plano (pág. 846)
+- `2_diagramas/netter_p0847_Musculos_de_la_region_plantar_del_pie_tercer.jpg` — Músculos de la región plantar del pie: tercer plano (pág. 847)
+- `2_diagramas/netter_p0848_Musculos_interoseos_y_arterias_profundas_del.jpg` — Músculos interóseos y arterias profundas del pie (pág. 848)
+- `2_diagramas/netter_p0849_Musculos_interoseos_del_pie.jpg` — Músculos interóseos del pie (pág. 849)
+- `2_diagramas/netter_p0850_Musculos_interoseos_del_pie.jpg` — Músculos interóseos del pie (pág. 850)
+- `2_diagramas/netter_p0851_Inervacion_y_vasculatura_Nervios_femoral_y_c.jpg` — Inervación y vasculatura Nervios femoral y cutáneo femoral lateral (pág. 851)
+- `2_diagramas/netter_p0852_Nervio_obturador.jpg` — Nervio obturador (pág. 852)
+- `2_diagramas/netter_p0853_Nervio_ciatico_y_nervio_cutaneo_femoral_post.jpg` — Nervio ciático y nervio cutáneo femoral posterior (pág. 853)
+- `2_diagramas/netter_p0854_Nervio_tibial.jpg` — Nervio tibial (pág. 854)
+- `2_diagramas/netter_p0855_Nervio_peroneo_comun.jpg` — Nervio peroneo común (pág. 855)
+- `2_diagramas/netter_p0856_Nervio_peroneo_comun.jpg` — Nervio peroneo común (pág. 856)
+
+## Imágenes diagnósticas (53)
+
+### Atlas UBA Módulo A
+- `3_imagenes_diagnosticas/modA_L253_limpia_Pie_Radiografia_en_proyeccion_lateral.jpg` — Lám. 253 · Pie. Radiografía en proyección lateral (pág. 281)
+- `3_imagenes_diagnosticas/modA_L254_num_Pie_Radiografia_en_proyeccion_lateral.jpg` — Lám. 254 · Pie. Radiografía en proyección lateral (pág. 282)
+  - Leyenda: -Articulaciones: 1. Articulación tibioperoneoastragalina –Huesos: 2. Calcáneo 3. Astrágalo 4. Cuboides 5. Navicular 6. Cuneiforme medial 7. Quinto metatarsiano Lám. 254: Pie. Radiografía en proyección lateral. Cátedra I UAPIAlfaro MA S I P A
+- `3_imagenes_diagnosticas/modA_L255_limpia_Pie_Radiografia_en_proyeccion_oblicua.jpg` — Lám. 255 · Pie. Radiografía en proyección oblicua (pág. 283)
+- `3_imagenes_diagnosticas/modA_L256_num_Pie_Radiografia_en_proyeccion_oblicua.jpg` — Lám. 256 · Pie. Radiografía en proyección oblicua (pág. 284)
+  - Leyenda: -Huesos: 1. Tuberosidad del calcáneo 2. Cabeza del astrágalo 3. Calcáneo 4 . Seno del tarso 5. Navicular 6. Cuneiforme lateral 7. Primer metatarsiano 8. Cuarto metatarsiano -Articulaciones: 9. Articulación tarsometatasiana 10. Articulación tarsometatarsiana Lám. 256: Pie. Radiografía en proyección oblicua. Cátedra I UAPIAlfaro MA S I P A
+- `3_imagenes_diagnosticas/modA_L257_limpia_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 257 · Pie. Radiografía en proyección anteroposterior (pág. 285)
+- `3_imagenes_diagnosticas/modA_L258_num_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 258 · Pie. Radiografía en proyección anteroposterior (pág. 286)
+  - Leyenda: 1. Calcáneo 2. Astrágalo 3. Navicular 4. Cuboides 5. Cuneiforme medial 6. Cuneiforme intermedio 7. Cuneiforme lateral 8. 1º metatarsiano 9. 2º metatarsiano 10. 3º metatarsiano 11. 4º metatarsiano 12. 5º metatarsiano 13. Extremo distal 1º dedo 14. Falange proximal 5º dedo 15. Falange proximal 1º dedo 16. Falange proximal 2º dedo 17. Falange proximal 3º dedo 18. Falange proximal 4º dedo 19. Falange media 5º dedo 20. Falange distal 5º dedo Lám. 258: Pie. Radiografía en proyección anteroposterior. Cátedra I UAPIAlfaro MA P A M L
+- `3_imagenes_diagnosticas/modA_L259_limpia_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 259 · Pie. Radiografía en proyección anteroposterior con angulación de 10° (pág. 287)
+- `3_imagenes_diagnosticas/modA_L260_num_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 260 · Pie. Radiografía en proyección anteroposterior con angulación de 10° (pág. 288)
+  - Leyenda: -Huesos: 1. Cuneiforme medial 2. Cuneiforme intermedio 3. Base 5º metatarsiano 4. Base 1º metatarsiano 5. 1º metatarsiano 6 2º i 7. 3º metatarsiano 8. 4º metatarsiano 9. 5º metatarsiano 10. Cabeza 1º metatarsiano 11. Hueso sesamoideo 12. Cabeza 2º i 13. Falange proximal 3º dedo 14. Falange proximal 2º dedo 15. Falange proximal 2º dedo 16. Falange proximal 4º d d 17. Falange distal 1º dedo -Otros: 18. Artitulación metatarsofalángica Lám. 260: Pie. Radiografía en proyección anteroposterior con angulación de 10°. Cátedra I UAPIAlfaro MA P A M L
+- `3_imagenes_diagnosticas/modA_L261_limpia_Pie_Radiografia_en_proyeccion_lateral_de.jpg` — Lám. 261 · Pie. Radiografía en proyección lateral del 1º dedo (pág. 289)
+- `3_imagenes_diagnosticas/modA_L262_num_Pie_Radiografia_en_proyeccion_lateral_de.jpg` — Lám. 262 · Pie. Radiografía en proyección lateral del 1º dedo (pág. 290)
+  - Leyenda: -Huesos: 1. Primer metartasiano 2. Cabeza 1º metatarsiano 3. Falange proximal 1º dedo 4. Falange proximal 2º dedo 5. Falange proximal 3º dedo 6. Falange media 2º dedo 7. Falange distal 1º dedo –Otros: 8. Articulación interfalángica proximal Lám. 262: Pie. Radiografía en proyección lateral del 1º dedo. Cátedra I UAPIAlfaro MA P A M L
+- `3_imagenes_diagnosticas/modA_L263_limpia_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 263 · Pie. Radiografía en proyección anteroposterior oblicua con rotación medial (pág. 291)
+- `3_imagenes_diagnosticas/modA_L264_num_Pie_Radiografia_en_proyeccion_anteropost.jpg` — Lám. 264 · Pie. Radiografía en proyección anteroposterior oblicua con rotación medial (pág. 292)
+  - Leyenda: -Huesos: 1. Huesos astrágalo 2. Hueso calcáneo 3. Hueso navicular 4. Hueso cuboides 5. 1º metatarsiano 6. 5º metatarsiano 7. Falange proximal del 1º dedo Lám. 264: Pie. Radiografía en proyección anteroposterior oblicua con rotación medial. Cátedra I UAPIAlfaro MA P A M L
+
+### Atlas Fotográfico Cát. 1
+- `3_imagenes_diagnosticas/cat1_L155_Rx_pie_lateral.jpg` — Lám. 155 · Rx pie lateral (pág. 201)
+- `3_imagenes_diagnosticas/cat1_L156_Rx_pie_oblicua.jpg` — Lám. 156 · Rx pie oblicua (pág. 202)
+- `3_imagenes_diagnosticas/cat1_L157_Rx_pie_inferosuperior.jpg` — Lám. 157 · Rx pie inferosuperior (pág. 203)
+- `3_imagenes_diagnosticas/cat1_L158_Rx_pie_inferosuperior_con_angulacion_de_10.jpg` — Lám. 158 · Rx pie inferosuperior con angulación de 10 (pág. 204)
+- `3_imagenes_diagnosticas/cat1_L159_Rx_pie_lateral_del_dedo_gordo.jpg` — Lám. 159 · Rx pie lateral del dedo gordo (pág. 205)
+- `3_imagenes_diagnosticas/cat1_L160_Rx_pie_oblicua_con_rotacion_medial.jpg` — Lám. 160 · Rx pie oblicua con rotación medial (pág. 206)
+
+### Campus 2026 · anatomía por imágenes
+- `3_imagenes_diagnosticas/campus_01_TP8_RMPIERNA1.jpg` — TP8-RMPIERNA1 (pág. 1)
+- `3_imagenes_diagnosticas/campus_02_TP8_RMPIERNA2.jpg` — TP8-RMPIERNA2 (pág. 2)
+- `3_imagenes_diagnosticas/campus_03_TP8_RMTobilloAx1.jpg` — TP8-RMTobilloAx1 (pág. 3)
+- `3_imagenes_diagnosticas/campus_04_TP8_RMTobilloAx1_2.jpg` — TP8-RMTobilloAx1_2 (pág. 4)
+- `3_imagenes_diagnosticas/campus_05_TP8_RMTobilloCor1.jpg` — TP8-RMTobilloCor1 (pág. 5)
+- `3_imagenes_diagnosticas/campus_06_TP8_RMTobilloCor1_2.jpg` — TP8-RMTobilloCor1_2 (pág. 6)
+- `3_imagenes_diagnosticas/campus_07_TP8_RMTobilloCor2.jpg` — TP8-RMTobilloCor2 (pág. 7)
+- `3_imagenes_diagnosticas/campus_08_TP8_RMTobilloCor2_2.jpg` — TP8-RMTobilloCor2_2 (pág. 8)
+- `3_imagenes_diagnosticas/campus_09_TP8_RMTobilloSag1.jpg` — TP8-RMTobilloSag1 (pág. 9)
+- `3_imagenes_diagnosticas/campus_10_TP8_RMTobilloSag1_2.jpg` — TP8-RMTobilloSag1_2 (pág. 10)
+- `3_imagenes_diagnosticas/campus_11_TP8_RMTobilloSag2.jpg` — TP8-RMTobilloSag2 (pág. 11)
+- `3_imagenes_diagnosticas/campus_12_TP8_RMTobilloSag2_2.jpg` — TP8-RMTobilloSag2_2 (pág. 12)
+- `3_imagenes_diagnosticas/campus_13_TP8_RMTobilloSag3.jpg` — TP8-RMTobilloSag3 (pág. 13)
+- `3_imagenes_diagnosticas/campus_14_TP8_RMTobilloSag3_2.jpg` — TP8-RMTobilloSag3_2 (pág. 14)
+- `3_imagenes_diagnosticas/campus_15_TP8_RMTobilloSag4.jpg` — TP8-RMTobilloSag4 (pág. 15)
+- `3_imagenes_diagnosticas/campus_16_TP8_RMTobilloSag4_2.jpg` — TP8-RMTobilloSag4_2 (pág. 16)
+- `3_imagenes_diagnosticas/campus_17_TP8_RxPie1.jpg` — TP8-RxPie1 (pág. 17)
+- `3_imagenes_diagnosticas/campus_18_TP8_RxPie2.jpg` — TP8-RxPie2 (pág. 18)
+- `3_imagenes_diagnosticas/campus_19_TP8_RxPie3.jpg` — TP8-RxPie3 (pág. 19)
+- `3_imagenes_diagnosticas/campus_20_TP8_RxPie4.jpg` — TP8-RxPie4 (pág. 20)
+- `3_imagenes_diagnosticas/campus_21_TP8_RxPie5.jpg` — TP8-RxPie5 (pág. 21)
+- `3_imagenes_diagnosticas/campus_22_TP8_RxPie6.jpg` — TP8-RxPie6 (pág. 22)
+
+### Weir, atlas por imágenes
+- `3_imagenes_diagnosticas/weir_p227_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 227)
+  - Texto de la página: 212 c d 1 11 2 13 4 5 15 6 16 7 17 18 9 10 1 15 1 Calcáneo 2 Hueso cuboides 3 Peroné 4 Cabeza del astrágalo 5 Hueso cuneiforme lateral 6 Maléolo lateral 7 Apófisis lateral del calcáneo 8 Tubérculo lateral del astrágalo 9 Cuello del astrágalo 10 Maléolo medial de la tibia 11 Apófisis medial del calcáneo 12 Tubérculo medial del astrágalo 13 Hueso navicular 14 Región de la sindesmosis tibioperonea 15
+- `3_imagenes_diagnosticas/weir_p228_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 228)
+  - Texto de la página: 213 Tobillo 1 Calcáneo 2 Centro de osificación de la epífisis distal del peroné 3 Centro de osificación de la epífisis distal de la tibia 4 Centro de osificación de la parte posterior del calcáneo 5 Hueso cuboides 6 Línea epifisaria 7 Peroné 8 Hueso cuneiforme intermedio 9 Hueso cuneiforme lateral 10 Hueso navicular 11 Astrágalo 12 Tibia (a) Tobillo de una niña de 3 años. (b) Tobillo de una niña d
+- `3_imagenes_diagnosticas/weir_p229_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 229)
+  - Texto de la página: 214 Pie Pie. (a) Proyección dorsoplantar. (b) Proyección dorsoplantar oblicua. (c) y (d) Hueso navicular. 1 Calcáneo 2 Hueso cuboides 3 Falange distal del segundo dedo 4 Primer metatarsiano 5 Hueso cuneiforme intermedio 6 Hueso cuneiforme lateral 7 Hueso cuneiforme medial 8 Falange media del segundo dedo 9 Hueso navicular 10 Falange proximal del segundo dedo 11 Huesos sesamoideos en el músculo fle
+- `3_imagenes_diagnosticas/weir_p230_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 230)
+  - Texto de la página: 215 Pie 1 Calcáneo 2 Centro de osificación de la epífisis distal del peroné 3 Centro de osificación de la falange distal del segundo dedo 4 Centro de osificación de la epífisis distal de la tibia 5 Centro de osificación del primer metatarsiano 6 Centro de osificación de la falange media del segundo dedo 7 Centro de osificación de la parte posterior del calcáneo 8 Centro de osificación de la falang
+- `3_imagenes_diagnosticas/weir_p231_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 231)
+  - Texto de la página: 216 Vasos del miembro inferior (a) Arteriografía femoral. Se han contrastado los ejes arteriales femoropoplíteos y tibiales mediante la cateterización de la aorta abdominal distal y la inyección de medio de contraste. Se ha seguido cómo la columna de contraste pasa a las piernas. Si solamente se pretende obtener imágenes de un miembro, es suficiente inyectar en la arteria femoral homolateral. La a
+- `3_imagenes_diagnosticas/weir_p232_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 232)
+  - Texto de la página: 217 b 18 1 14 3 8 a 17 20 6 5 1 c d 1 12 13 14 5 6 17 18 18 17 5 6 1 18 18 14 12 13 4 2 10 7 16 19 18 14 13 12 15 11 9 Vasos del miembro inferior (a) Arteriografía poplítea. (b) Arteriografía del pie, imagen lateral. (c) Venografía del pie. (d) Angiografía por RM de arterias de la pantorrilla. 1 Arteria tibial anterior 2 Arco venoso dorsal 3 Arteria pedia (dorsal del pie) 4 Vena safena mayor (inte
+- `3_imagenes_diagnosticas/weir_p233_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 233)
+  - Texto de la página: 218 Vasos del miembro inferior (a) – (c) Venografías del miembro inferior. b 2 3 6 5 9 7 9 c 9 7 1 8 10 a 2 3 4 9 1 Vena tibial anterior 2 Vena femoral 3 Vena safena mayor (interna) 4 Vena circunfleja femoral lateral 5 Rama muscular tributaria de la vena femoral 6 Vena perforante 7 Vena poplítea 8 Venas tibiales posteriores 9 Válvulas venosas 10 Plexo venoso de la pantorrilla
+- `3_imagenes_diagnosticas/weir_p244_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 244)
+  - Texto de la página: 229 Pantorrilla b 18 d e 18 5 19 3 20 4 14 17 11 10 1 6 13 9 16 15 2 7 12 18 5 19 3 20 4 14 17 11 10 8 1 6 13 9 16 15 7 12 5 19 3 20 4 14 17 11 10 8 6 13 16 15 7 (a) – (e) Pantorrilla, imágenes axiales de RM. a c 18 5 19 3 20 4 17 11 10 8 1 6 13 9 16 15 7 12 18 21 5 19 3 20 14 17 11 10 8 1 15 16 9 14 1 Arteria tibial anterior 2 Aponeurosis del músculo gastrocnemio 3 Músculo extensor largo de los d
+- `3_imagenes_diagnosticas/weir_p245_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 245)
+  - Texto de la página: 230 1 Ligamento tibioperoneo anterior inferior 2 Ligamento tibioperoneo posterior inferior 3 Ligamento peroneoastragalino anterior 4 Ligamento peroneoastragalino posterior 5 Retináculo peroneo 6 Paquete vasculonervioso 7 Articulación peroneoastragalina 8 Retináculo extensor 9 Retináculo flexor 10 Músculo extensor de los dedos 11 Músculo extensor largo del primer dedo 12 Peroné 13 Articulación tibi
+- `3_imagenes_diagnosticas/weir_p246_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 246)
+  - Texto de la página: 231 1 Músculo extensor corto de los dedos 2 Hueso cuneiforme medial 3 Hueso cuneiforme lateral 4 Hueso cuneiforme intermedio 5 Hueso navicular 6 Hueso cuboides 7 Vasos y nervio plantares mediales 8 Vasos y nervio plantares laterales 9 Cabeza del primer hueso metatarsiano 10 Cuerpo adiposo del talón 11 Base del quinto hueso metatarsiano (tuberosidad) 12 Segundo hueso metatarsiano 13 Tercer hueso me
+- `3_imagenes_diagnosticas/weir_p247_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 247)
+  - Texto de la página: 232 Tobillo 18 Músculo cuadrado plantar 19 Músculo flexor del quinto dedo 20 Músculo flexor corto de los dedos 21 Músculo flexor corto del primer dedo 22 Maléolo lateral 23 Vasos y nervio plantares laterales 24 Maléolo medial 25 Arteria y nervio plantar medial 26 Hueso navicular 27 Aponeurosis plantar 28 Sustentaculum tali 29 Hueso astrágalo 30 Articulación peroneoastragalina 31 Tendón del músculo
+- `3_imagenes_diagnosticas/weir_p248_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 248)
+  - Texto de la página: 233 Tobillo 31 Músculo sóleo 32 Sustentaculum tali 33 Articulación astragalonavicular 34 Hueso astrágalo 35 Seno del tarso 36 Tendón calcáneo (tendón de Aquiles) 37 Tendón del músculo extensor de los dedos 38 Tendón del músculo flexor largo de los dedos 39 Tendón del músculo flexor largo del primer dedo 40 Tendón del músculo peroneo corto 41 Tendón del músculo peroneo largo 42 Tendón del músculo t
+- `3_imagenes_diagnosticas/weir_p249_Pierna_tobillo_pie_y_vasos.jpg` —  (pág. 249)
+  - Texto de la página: 234 Pie 18 Músculos interóseos 19 Hueso cuneiforme lateral 20 Maléolo lateral 21 Nervio plantar lateral 22 Hueso cuneiforme medial 23 Arteria y nervio plantar medial 24 Hueso navicular 25 Cuello del astrágalo 26 Músculo oponente del quinto dedo 27 Aponeurosis plantar 28 Músculo interóseo plantar 29 Diáfisis de los cinco huesos metatarsianos 30 Hueso astrágalo 31 Seno del tarso 32 Tendón del múscul
